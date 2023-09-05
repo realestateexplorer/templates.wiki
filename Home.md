@@ -3,6 +3,9 @@
 ### [Technical Babaji: Angular 15 CRUD app using material UI | JSON-server | step by step](https://www.youtube.com/watch?v=4mKY_yDq64g## )
 [https://github.com/Tariqu/angular-crud-app](https://github.com/Tariqu/angular-crud-app)
 
+## [Nihira Techiees: Angular 14 Full Course with real time example 2022 ( angular crud + authentication + Material UI)](https://www.youtube.com/watch?v=rZCQiMdQsxE)
+[https://github.com/nihira2020/angular14](https://github.com/nihira2020/angular14)
+
 ### [Monsterlessons Academy: Build a Todo App With Angular - Angular Todo List Tutorial](https://www.youtube.com/watch?v=uyTC0Skvvls)
 [https://github.com/monsterlessonsacademy/monsterlessonsacademy/tree/87-angular-todo-list-app](https://github.com/monsterlessonsacademy/monsterlessonsacademy/tree/87-angular-todo-list-app)
 
