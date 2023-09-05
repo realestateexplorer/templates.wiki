@@ -14,14 +14,18 @@
 [https://github.com/nihira2020/WEBAPI_CORE_7](https://github.com/nihira2020/WEBAPI_CORE_7)
 [https://github.com/nihira2020/Database/blob/main/Test_DB_Script.sql](https://github.com/nihira2020/Database/blob/main/Test_DB_Script.sql)
 
+### [Nihira Techiees: .NET 7.0 Web API CRUD actions using dapper and SqlServer](https://www.youtube.com/watch?v=wErQH7foJIY)
+[https://github.com/nihira2020/LearnDapper](https://github.com/nihira2020/LearnDapper)
+
 ### Both
 ## [CodAffection: Asp.Net Core Web API CRUD with Angular 16](https://www.youtube.com/watch?v=OZGdKYzUYvU&list=PLjC4UKOOcfDQtElvsn1ZCAHatLtqDrTgQ)
 [https://github.com/CodAffection/Asp.Net-Core-Web-API-CRUD-Operations-with-Angular-16/tree/main](https://github.com/CodAffection/Asp.Net-Core-Web-API-CRUD-Operations-with-Angular-16/tree/main)
 
 [https://github.com/nihira2020/PPT/blob/main/API%20Full%20Course.pptx](https://github.com/nihira2020/PPT/blob/main/API%20Full%20Course.pptx)
 
-### [Nihira Techiees: .NET 7.0 Web API CRUD actions using dapper and SqlServer](https://www.youtube.com/watch?v=wErQH7foJIY)
-[https://github.com/nihira2020/LearnDapper](https://github.com/nihira2020/LearnDapper)
+[https://the-art-of-engineer.blogspot.com/2023/06/full-stack-web-app-using-angular-16-net.html](https://the-art-of-engineer.blogspot.com/2023/06/full-stack-web-app-using-angular-16-net.html)
+
+
 
 ## Excel
 ### [IAmTimCorey: Creating Excel Files in C#](https://www.youtube.com/watch?v=j3S3aI8nMeE)
