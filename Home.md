@@ -8,6 +8,9 @@
 
 ### [Codevolution: Angular Tutorial For Beginners](https://www.youtube.com/playlist?list=PLC3y8-rFHvwhBRAgFinJR8KHIrCdTkZcZ)
 
+### [Get Arrays: Angular HTTP API | FULL COURSE](https://www.youtube.com/watch?v=k8qDGBFPfXk)
+[https://github.com/juniorro/angularhttp](https://github.com/juniorro/angularhttp)
+
 ### [Monsterlessons Academy: Angular Tutorial for Beginners: Learn Angular & Typescript](https://www.youtube.com/watch?v=Pd98NIR63cU&list=PLEjh-YiSBCDIwxKLivO0_-mEoo1XGS8SM)
 
 ### [Monsterlessons Academy: Build a Todo App With Angular - Angular Todo List Tutorial](https://www.youtube.com/watch?v=uyTC0Skvvls)
