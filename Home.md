@@ -3,7 +3,10 @@
 ### [Technical Babaji: Angular 15 CRUD app using material UI | JSON-server | step by step](https://www.youtube.com/watch?v=4mKY_yDq64g## )
 [https://github.com/Tariqu/angular-crud-app](https://github.com/Tariqu/angular-crud-app)
 
-[Monsterlessons Academy: Build a Todo App With Angular - Angular Todo List Tutorial](https://www.youtube.com/watch?v=uyTC0Skvvls)
+### [Monsterlessons Academy: Build a Todo App With Angular - Angular Todo List Tutorial](https://www.youtube.com/watch?v=uyTC0Skvvls)
+
+### [Monsterlessons Academy: Rxjs Streams in Angular - Normalizing Data (Map and Pipe Operator)](https://www.youtube.com/watch?v=lReVSh_7bKs)
+[https://github.com/monsterlessonsacademy/monsterlessonsacademy/tree/rxjs-and-streams-in-angular](https://github.com/monsterlessonsacademy/monsterlessonsacademy/tree/rxjs-and-streams-in-angular)
 
 ## Web API
 ### [Nihira Techiees: .NET 7.0 Web API Full course with CRUD actions, Authentication, FileHandling & IIS Deployment - 2023](https://www.youtube.com/watch?v=zNRVz7dgfuE)
