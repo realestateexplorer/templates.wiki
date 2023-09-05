@@ -32,6 +32,9 @@
 [Tutus Funny: Angular with Asp.Net Core web Api Full Stack Crud Application](https://www.youtube.com/watch?v=wMZMB5rOP64)
 [https://www.tutussfunny.com/angular-with-asp-net-core-web-api-full-stack-crud-application/](https://www.tutussfunny.com/angular-with-asp-net-core-web-api-full-stack-crud-application/)
 
+[CodAffection: ASP.NET Core Web API CRUD with Angular 11](https://www.youtube.com/watch?v=S5dzfuh3t8U)
+[https://github.com/CodAffection/Asp.Net-Core-5.0-Web-API-CRUD-with-Angular-11](https://github.com/CodAffection/Asp.Net-Core-5.0-Web-API-CRUD-with-Angular-11)
+
 ## Excel
 ### [IAmTimCorey: Creating Excel Files in C#](https://www.youtube.com/watch?v=j3S3aI8nMeE)
 
