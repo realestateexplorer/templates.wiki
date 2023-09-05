@@ -6,6 +6,8 @@
 ### [Nihira Techiees: Angular 14 Full Course with real time example 2022 ( angular crud + authentication + Material UI)](https://www.youtube.com/watch?v=rZCQiMdQsxE)
 [https://github.com/nihira2020/angular14](https://github.com/nihira2020/angular14)
 
+[Codevolution: Angular Tutorial For Beginners](https://www.youtube.com/playlist?list=PLC3y8-rFHvwhBRAgFinJR8KHIrCdTkZcZ)](https://www.youtube.com/watch?v=0eWrpsCLMJQ&list=PLC3y8-rFHvwhBRAgFinJR8KHIrCdTkZcZ)
+
 ### [Monsterlessons Academy: Angular Tutorial for Beginners: Learn Angular & Typescript](https://www.youtube.com/watch?v=Pd98NIR63cU&list=PLEjh-YiSBCDIwxKLivO0_-mEoo1XGS8SM)
 
 ### [Monsterlessons Academy: Build a Todo App With Angular - Angular Todo List Tutorial](https://www.youtube.com/watch?v=uyTC0Skvvls)
