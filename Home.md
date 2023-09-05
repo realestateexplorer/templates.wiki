@@ -21,6 +21,7 @@
 ## [CodAffection: Asp.Net Core Web API CRUD with Angular 16](https://www.youtube.com/watch?v=OZGdKYzUYvU&list=PLjC4UKOOcfDQtElvsn1ZCAHatLtqDrTgQ)
 [https://github.com/CodAffection/Asp.Net-Core-Web-API-CRUD-Operations-with-Angular-16/tree/main](https://github.com/CodAffection/Asp.Net-Core-Web-API-CRUD-Operations-with-Angular-16/tree/main)
 
+[[Art of Engineer: Build app using Angular 16, .NET Core Web API and Microsoft SQL Server](https://www.youtube.com/watch?v=9ZD7cKIaxdM)
 [https://github.com/nihira2020/PPT/blob/main/API%20Full%20Course.pptx](https://github.com/nihira2020/PPT/blob/main/API%20Full%20Course.pptx)
 
 [https://the-art-of-engineer.blogspot.com/2023/06/full-stack-web-app-using-angular-16-net.html](https://the-art-of-engineer.blogspot.com/2023/06/full-stack-web-app-using-angular-16-net.html)
