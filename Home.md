@@ -4,6 +4,7 @@
 [https://github.com/Tariqu/angular-crud-app](https://github.com/Tariqu/angular-crud-app)
 
 ### [Monsterlessons Academy: Build a Todo App With Angular - Angular Todo List Tutorial](https://www.youtube.com/watch?v=uyTC0Skvvls)
+[https://github.com/monsterlessonsacademy/monsterlessonsacademy/tree/87-angular-todo-list-app](https://github.com/monsterlessonsacademy/monsterlessonsacademy/tree/87-angular-todo-list-app)
 
 ### [Monsterlessons Academy: Rxjs Streams in Angular - Normalizing Data (Map and Pipe Operator)](https://www.youtube.com/watch?v=lReVSh_7bKs)
 [https://github.com/monsterlessonsacademy/monsterlessonsacademy/tree/rxjs-and-streams-in-angular](https://github.com/monsterlessonsacademy/monsterlessonsacademy/tree/rxjs-and-streams-in-angular)
