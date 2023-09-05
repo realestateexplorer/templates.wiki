@@ -3,6 +3,8 @@
 ### [Technical Babaji: Angular 15 CRUD app using material UI | JSON-server | step by step](https://www.youtube.com/watch?v=4mKY_yDq64g## )
 [https://github.com/Tariqu/angular-crud-app](https://github.com/Tariqu/angular-crud-app)
 
+[Monsterlessons Academy: Build a Todo App With Angular - Angular Todo List Tutorial](https://www.youtube.com/watch?v=uyTC0Skvvls)
+
 ## Web API
 ### [Nihira Techiees: .NET 7.0 Web API Full course with CRUD actions, Authentication, FileHandling & IIS Deployment - 2023](https://www.youtube.com/watch?v=zNRVz7dgfuE)
 [https://github.com/nihira2020/WEBAPI_CORE_7](https://github.com/nihira2020/WEBAPI_CORE_7)
