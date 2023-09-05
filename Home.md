@@ -1,8 +1,8 @@
 [Nihira Techiees: .NET 7.0 Web API Full course with CRUD actions, Authentication, FileHandling & IIS Deployment - 2023](https://www.youtube.com/watch?v=zNRVz7dgfuE)
-(https://github.com/nihira2020/WEBAPI_CORE_7)
-(https://github.com/nihira2020/Database/blob/main/Test_DB_Script.sql)
-(https://github.com/nihira2020/PPT/blob/main/API%20Full%20Course.pptx)
+[](https://github.com/nihira2020/WEBAPI_CORE_7)
+[](https://github.com/nihira2020/Database/blob/main/Test_DB_Script.sql)
+[](https://github.com/nihira2020/PPT/blob/main/API%20Full%20Course.pptx)
 
 
 [Nihira Techiees: .NET 7.0 Web API CRUD actions using dapper and SqlServer](https://www.youtube.com/watch?v=wErQH7foJIY)
-https://github.com/nihira2020/LearnDapper
+[](https://github.com/nihira2020/LearnDapper)
