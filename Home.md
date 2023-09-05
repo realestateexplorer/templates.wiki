@@ -26,6 +26,8 @@
 
 [https://the-art-of-engineer.blogspot.com/2023/06/full-stack-web-app-using-angular-16-net.html](https://the-art-of-engineer.blogspot.com/2023/06/full-stack-web-app-using-angular-16-net.html)
 
+## [Ripon Datta: Create Modern Web Apps with Angular 16, ASP.NET Web API, EF Core, and Bootstrap 5!](https://www.youtube.com/watch?v=4X8qcOIOupw)
+[https://github.com/RiponDatta/Angular-16-with-ASP-NET-Web-API-EntityFrameworkCore-and-Bootstrap-5](https://github.com/RiponDatta/Angular-16-with-ASP-NET-Web-API-EntityFrameworkCore-and-Bootstrap-5)
 
 
 ## Excel
