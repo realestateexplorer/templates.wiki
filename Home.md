@@ -38,6 +38,10 @@
 ### [CodAffection: ASP.NET Core Web API CRUD with Angular 11](https://www.youtube.com/watch?v=S5dzfuh3t8U)
 [https://github.com/CodAffection/Asp.Net-Core-5.0-Web-API-CRUD-with-Angular-11](https://github.com/CodAffection/Asp.Net-Core-5.0-Web-API-CRUD-with-Angular-11)
 
+### [James Schneider: .NET 6 Web API with Entity Framework Core and SQL Server. Angular 13 CRUD App. Full stack.](https://www.youtube.com/watch?v=rzPFEuKlPhM)
+[https://github.com/james-schneider/angular13-inspection-app](https://github.com/james-schneider/angular13-inspection-app)
+[https://github.com/james-schneider/inspection-app-api](https://github.com/james-schneider/inspection-app-api)
+
 ## Excel
 ### [IAmTimCorey: Creating Excel Files in C#](https://www.youtube.com/watch?v=j3S3aI8nMeE)
 
