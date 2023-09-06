@@ -27,6 +27,10 @@
 ### [Nihira Techiees: .NET 7.0 Web API CRUD actions using dapper and SqlServer](https://www.youtube.com/watch?v=wErQH7foJIY)
 [https://github.com/nihira2020/LearnDapper](https://github.com/nihira2020/LearnDapper)
 
+### [IAmTimCorey: What Are Your Thoughts on Entity Framework Core vs. Dapper?](https://www.youtube.com/watch?v=7ZcbHFmgVAI)
+### [IAmTimCorey: Advanced Dapper in C# - SQL Transactions, Mulitple DataSets, UDTs, and more](https://www.youtube.com/watch?v=eKkh5Xm0OlU)
+### [IAmTimCorey: Simple C# Data Access with Dapper and SQL - Minimal API Project Part 1](https://www.youtube.com/watch?v=dwMFg6uxQ0I)
+
 ### Both
 ### [CodAffection: Asp.Net Core Web API CRUD with Angular 16](https://www.youtube.com/watch?v=OZGdKYzUYvU&list=PLjC4UKOOcfDQtElvsn1ZCAHatLtqDrTgQ)
 [https://github.com/CodAffection/Asp.Net-Core-Web-API-CRUD-Operations-with-Angular-16/tree/main](https://github.com/CodAffection/Asp.Net-Core-Web-API-CRUD-Operations-with-Angular-16/tree/main)
