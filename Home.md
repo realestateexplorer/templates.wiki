@@ -22,6 +22,9 @@
 ### [Monsterlessons Academy: Rxjs Streams in Angular - Normalizing Data (Map and Pipe Operator)](https://www.youtube.com/watch?v=lReVSh_7bKs)
 [https://github.com/monsterlessonsacademy/monsterlessonsacademy/tree/rxjs-and-streams-in-angular](https://github.com/monsterlessonsacademy/monsterlessonsacademy/tree/rxjs-and-streams-in-angular)
 
+### [Praveen Classes: Angular HTTP CRUD Methods Part 1 - GET and POST](https://www.youtube.com/watch?v=RKry4i3Inr8)
+### [Praveen Classes: Angular HTTP CRUD methods Part 2 - PUT and DELETE](https://www.youtube.com/watch?v=J2PC6BUORUE)
+
 ## Web API
 ### [Nihira Techiees: .NET 7.0 Web API Full course with CRUD actions, Authentication, FileHandling & IIS Deployment - 2023](https://www.youtube.com/watch?v=zNRVz7dgfuE)
 [https://github.com/nihira2020/WEBAPI_CORE_7](https://github.com/nihira2020/WEBAPI_CORE_7)
