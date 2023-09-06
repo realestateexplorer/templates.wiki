@@ -27,6 +27,9 @@
 ### [Nihira Techiees: .NET 7.0 Web API CRUD actions using dapper and SqlServer](https://www.youtube.com/watch?v=wErQH7foJIY)
 [https://github.com/nihira2020/LearnDapper](https://github.com/nihira2020/LearnDapper)
 
+### [Ravindra Devrani: DotNet Core MVC CRUD With Dapper](https://www.youtube.com/watch?v=-JDuV5d05Qc)
+[https://github.com/rd003/Dapper-With-Sp-Mvc-Demo](https://github.com/rd003/Dapper-With-Sp-Mvc-Demo)
+
 ### [IAmTimCorey: What Are Your Thoughts on Entity Framework Core vs. Dapper?](https://www.youtube.com/watch?v=7ZcbHFmgVAI)
 ### [IAmTimCorey: Advanced Dapper in C# - SQL Transactions, Mulitple DataSets, UDTs, and more](https://www.youtube.com/watch?v=eKkh5Xm0OlU)
 ### [IAmTimCorey: Simple C# Data Access with Dapper and SQL - Minimal API Project Part 1](https://www.youtube.com/watch?v=dwMFg6uxQ0I)
